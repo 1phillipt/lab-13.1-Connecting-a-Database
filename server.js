@@ -30,7 +30,7 @@ app.get('/', async (req, res)=>{
 
     }catch(error)
     {
-
+        console.log(' message: "Failed to connect to the database.')
     }finally{
  await client.close();
     }
